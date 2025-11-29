@@ -1,0 +1,268 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "The Shawshank Redemption",
+      "poster_path": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&q=80",
+      "release_date": "1994-09-23",
+      "vote_average": 8.7,
+      "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "genre_ids": [18, 80],
+      "genres": [
+        { "id": 18, "name": "Drama" },
+        { "id": 80, "name": "Crime" }
+      ],
+      "runtime": 142,
+      "tagline": "Fear can hold you prisoner. Hope can set you free."
+    },
+    {
+      "id": 2,
+      "title": "The Dark Knight",
+      "poster_path": "https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=500&q=80",
+      "release_date": "2008-07-18",
+      "vote_average": 8.5,
+      "overview": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "genre_ids": [28, 80, 18],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 80, "name": "Crime" },
+        { "id": 18, "name": "Drama" }
+      ],
+      "runtime": 152,
+      "tagline": "Why So Serious?"
+    },
+    {
+      "id": 3,
+      "title": "Inception",
+      "poster_path": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500&q=80",
+      "release_date": "2010-07-16",
+      "vote_average": 8.4,
+      "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+      "genre_ids": [28, 878, 53],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 878, "name": "Science Fiction" },
+        { "id": 53, "name": "Thriller" }
+      ],
+      "runtime": 148,
+      "tagline": "Your mind is the scene of the crime."
+    },
+    {
+      "id": 4,
+      "title": "Pulp Fiction",
+      "poster_path": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=500&q=80",
+      "release_date": "1994-10-14",
+      "vote_average": 8.3,
+      "overview": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
+      "genre_ids": [80, 53],
+      "genres": [
+        { "id": 80, "name": "Crime" },
+        { "id": 53, "name": "Thriller" }
+      ],
+      "runtime": 154,
+      "tagline": "Just because you are a character doesn't mean you have character."
+    },
+    {
+      "id": 5,
+      "title": "Forrest Gump",
+      "poster_path": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500&q=80",
+      "release_date": "1994-07-06",
+      "vote_average": 8.2,
+      "overview": "The presidencies of Kennedy and Johnson, the Vietnam War, and other historical events unfold from the perspective of an Alabama man with an IQ of 75.",
+      "genre_ids": [35, 18, 10749],
+      "genres": [
+        { "id": 35, "name": "Comedy" },
+        { "id": 18, "name": "Drama" },
+        { "id": 10749, "name": "Romance" }
+      ],
+      "runtime": 142,
+      "tagline": "Life is like a box of chocolates."
+    },
+    {
+      "id": 6,
+      "title": "The Matrix",
+      "poster_path": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500&q=80",
+      "release_date": "1999-03-31",
+      "vote_average": 8.2,
+      "overview": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+      "genre_ids": [28, 878],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 878, "name": "Science Fiction" }
+      ],
+      "runtime": 136,
+      "tagline": "Welcome to the Real World."
+    },
+    {
+      "id": 7,
+      "title": "Interstellar",
+      "poster_path": "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=500&q=80",
+      "release_date": "2014-11-07",
+      "vote_average": 8.1,
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "genre_ids": [12, 18, 878],
+      "genres": [
+        { "id": 12, "name": "Adventure" },
+        { "id": 18, "name": "Drama" },
+        { "id": 878, "name": "Science Fiction" }
+      ],
+      "runtime": 169,
+      "tagline": "Mankind was born on Earth. It was never meant to die here."
+    },
+    {
+      "id": 8,
+      "title": "The Godfather",
+      "poster_path": "https://images.unsplash.com/photo-1574267432644-f610a4ab6a9c?w=500&q=80",
+      "release_date": "1972-03-24",
+      "vote_average": 8.7,
+      "overview": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "genre_ids": [18, 80],
+      "genres": [
+        { "id": 18, "name": "Drama" },
+        { "id": 80, "name": "Crime" }
+      ],
+      "runtime": 175,
+      "tagline": "An offer you can't refuse."
+    },
+    {
+      "id": 9,
+      "title": "Gladiator",
+      "poster_path": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?w=500&q=80",
+      "release_date": "2000-05-05",
+      "vote_average": 8.0,
+      "overview": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+      "genre_ids": [28, 18, 12],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 18, "name": "Drama" },
+        { "id": 12, "name": "Adventure" }
+      ],
+      "runtime": 155,
+      "tagline": "What we do in life echoes in eternity."
+    },
+    {
+      "id": 10,
+      "title": "The Prestige",
+      "poster_path": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80",
+      "release_date": "2006-10-20",
+      "vote_average": 8.0,
+      "overview": "After a tragic accident, two stage magicians engage in a battle to create the ultimate illusion while sacrificing everything they have to outwit each other.",
+      "genre_ids": [18, 9648, 878],
+      "genres": [
+        { "id": 18, "name": "Drama" },
+        { "id": 9648, "name": "Mystery" },
+        { "id": 878, "name": "Science Fiction" }
+      ],
+      "runtime": 130,
+      "tagline": "Are You Watching Closely?"
+    },
+    {
+      "id": 11,
+      "title": "Parasite",
+      "poster_path": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=500&q=80",
+      "release_date": "2019-05-30",
+      "vote_average": 8.1,
+      "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+      "genre_ids": [35, 53, 18],
+      "genres": [
+        { "id": 35, "name": "Comedy" },
+        { "id": 53, "name": "Thriller" },
+        { "id": 18, "name": "Drama" }
+      ],
+      "runtime": 132,
+      "tagline": "Act like you own the place."
+    },
+    {
+      "id": 12,
+      "title": "The Lion King",
+      "poster_path": "https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=500&q=80",
+      "release_date": "1994-06-24",
+      "vote_average": 7.9,
+      "overview": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+      "genre_ids": [16, 18, 10751],
+      "genres": [
+        { "id": 16, "name": "Animation" },
+        { "id": 18, "name": "Drama" },
+        { "id": 10751, "name": "Family" }
+      ],
+      "runtime": 88,
+      "tagline": "The Circle of Life."
+    },
+    {
+      "id": 13,
+      "title": "Avengers: Endgame",
+      "poster_path": "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=500&q=80",
+      "release_date": "2019-04-26",
+      "vote_average": 8.0,
+      "overview": "After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos' actions and restore balance to the universe.",
+      "genre_ids": [28, 12, 878],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 12, "name": "Adventure" },
+        { "id": 878, "name": "Science Fiction" }
+      ],
+      "runtime": 181,
+      "tagline": "Part of the journey is the end."
+    },
+    {
+      "id": 14,
+      "title": "Joker",
+      "poster_path": "https://images.unsplash.com/photo-1608889476561-6242cfdbf622?w=500&q=80",
+      "release_date": "2019-10-04",
+      "vote_average": 7.8,
+      "overview": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime.",
+      "genre_ids": [80, 53, 18],
+      "genres": [
+        { "id": 80, "name": "Crime" },
+        { "id": 53, "name": "Thriller" },
+        { "id": 18, "name": "Drama" }
+      ],
+      "runtime": 122,
+      "tagline": "Put on a happy face."
+    },
+    {
+      "id": 15,
+      "title": "Titanic",
+      "poster_path": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80",
+      "release_date": "1997-12-19",
+      "vote_average": 7.9,
+      "overview": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+      "genre_ids": [18, 10749],
+      "genres": [
+        { "id": 18, "name": "Drama" },
+        { "id": 10749, "name": "Romance" }
+      ],
+      "runtime": 194,
+      "tagline": "Nothing on Earth could come between them."
+    },
+    {
+      "id": 16,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "poster_path": "https://images.unsplash.com/photo-1608889825103-eb5ed706fc64?w=500&q=80",
+      "release_date": "2018-12-14",
+      "vote_average": 8.0,
+      "overview": "Teen Miles Morales becomes Spider-Man of his reality, crossing paths with five counterparts from other dimensions to stop a threat for all realities.",
+      "genre_ids": [28, 12, 16],
+      "genres": [
+        { "id": 28, "name": "Action" },
+        { "id": 12, "name": "Adventure" },
+        { "id": 16, "name": "Animation" }
+      ],
+      "runtime": 117,
+      "tagline": "More Than One Wears the Mask."
+    }
+  ],
+  "genres": [
+    { "id": 28, "name": "Action" },
+    { "id": 12, "name": "Adventure" },
+    { "id": 16, "name": "Animation" },
+    { "id": 35, "name": "Comedy" },
+    { "id": 80, "name": "Crime" },
+    { "id": 18, "name": "Drama" },
+    { "id": 10751, "name": "Family" },
+    { "id": 9648, "name": "Mystery" },
+    { "id": 10749, "name": "Romance" },
+    { "id": 878, "name": "Science Fiction" },
+    { "id": 53, "name": "Thriller" }
+  ]
+}
